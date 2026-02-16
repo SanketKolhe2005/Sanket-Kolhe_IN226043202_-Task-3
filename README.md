@@ -1,5 +1,6 @@
 📊 Data Science Internship – February 2026
 Python Programming Assignment: Data Processing and Analysis
+
 📌 Overview
 
 This repository contains solutions to six practical Python problems focused on data processing, validation, and analysis.
@@ -19,6 +20,7 @@ Loops and Conditional Statements
 Each problem simulates a real-world scenario where data needs to be analyzed, filtered, or processed efficiently.
 
 🧠 Problem Statements Covered
+
 1️⃣ Employee Performance Bonus Eligibility
 
 Identifies the highest performance score.
@@ -76,6 +78,7 @@ Jupyter Notebook (.ipynb)
 GitHub for version control
 
 📂 Repository Structure
+
 Sanket-Kolhe_IN226043202_-Task-3
 │
 ├── Data_Processing_Assignment.ipynb
