@@ -77,12 +77,6 @@ Jupyter Notebook (.ipynb)
 
 GitHub for version control
 
-📂 Repository Structure
-
-Sanket-Kolhe_IN226043202_-Task-3
-│
-├── Data_Processing_Assignment.ipynb
-└── README.md
 
 ✅ Key Learning Outcomes
 
